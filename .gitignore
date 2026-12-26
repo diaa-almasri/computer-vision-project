@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+ar_wordsearch_T1_T5-output.md
+ar_wordsearch_T1_T5-output.txt
+result2.mp4

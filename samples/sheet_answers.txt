@@ -1,0 +1,22 @@
+PYTHON: start(row,col)=(2, 6) dir=SW
+VISION: start(row,col)=(8, 6) dir=NE
+CAMERA: start(row,col)=(9, 4) dir=NE
+MATRIX: start(row,col)=(9, 0) dir=NE
+THRESHOLD: start(row,col)=(0, 0) dir=E
+CONTOUR: start(row,col)=(7, 5) dir=NE
+KERNEL: start(row,col)=(1, 10) dir=SW
+PIXEL: start(row,col)=(2, 4) dir=SW
+LEVEL: start(row,col)=(10, 3) dir=E
+BINARY: start(row,col)=(11, 6) dir=E
+T H R E S H O L D Q M K
+N G L K C X L A K R K R
+O O W A P M P K Q E U T
+J Q C I D Y Z H R O D N
+C I X I T X B N T A O Y
+F E I H I Y E N R I E N
+L V O R I L O E S M E R
+Q N T S P C M I W K C I
+B A Z W F A V N C I A U
+M C Z I C C T H C I D O
+A K R L E V E L N I T E
+B Q W H D F B I N A R Y
